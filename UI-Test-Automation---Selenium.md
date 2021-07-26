@@ -6,7 +6,7 @@ The Page Object Model is a design pattern in Selenium for managing Web Elements.
 [Page Object Model](https://www.guru99.com/page-object-model-pom-page-factory-in-selenium-ultimate-guide.html)
 
 ### WebDriverHelper
-The WebDriver Helper manages WebDriver instance, it has functionality to launch Chrome locally (provided the **ChromeDriver **is stored in the following location (**C:\\SeleniumDriver**) or a **RemoteWebDriver **can be used to execute on a the likes of a Docker Container. 
+The WebDriver Helper manages WebDriver instance, it has functionality to launch Chrome locally (provided the **ChromeDriver ** is stored in the following location (**C:\\SeleniumDriver**) or a **RemoteWebDriver **can be used to execute on a the likes of a Docker Container. 
 
 ChromeDrivers can be downloaded from the following location - [ChromeDriver](https://chromedriver.chromium.org/downloads) the version of the ChromeDriver must match the version of your Chrome Installation.
 
