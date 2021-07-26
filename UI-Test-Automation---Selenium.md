@@ -1,5 +1,5 @@
 ## Framework
-The main premise behind the Frameworks is the use of the Page Object Model detailed below. This is aided by a WebDriverHelper Class that is used to manage the WebDriver instance, manage errors should they occur and add to the code readability.
+The main premise behind the Framework is the use of the Page Object Model detailed below. This is aided by a WebDriverHelper Class that is used to manage the WebDriver instance, manage errors should they occur and add to the code readability.
 
 ### Page Object Model
 The Page Object Model is a design pattern in Selenium for managing Web Elements. It uses a class to story the web elements, managing these like an object repository. 
